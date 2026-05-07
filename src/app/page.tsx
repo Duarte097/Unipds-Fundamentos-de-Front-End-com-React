@@ -21,18 +21,33 @@ export default function Home() {
             </Link>
           </li>
           <li>
-            <Link className="underline" href="/nivel-3/server-side">
+            <Link className="underline" href="/aula-3/server-side">
               Nivel 3 - Server-side
             </Link>
           </li>
           <li>
-            <Link className="underline" href="/nivel-3/client-side">
+            <Link className="underline" href="/aula-3/client-side">
               Nivel 3 - Client-side
             </Link>
           </li>
           <li>
             <Link className="underline" href="/aula-3/comunity-libraries">
               Aula 3 - Community librar
+            </Link>
+          </li>
+          <li>
+            <Link className="underline" href="/login">
+              Aula 4 - Login
+            </Link>
+          </li>
+          <li>
+            <Link className="underline" href="/teste-server">
+              Aula 4 - Test-server
+            </Link>
+          </li>
+          <li>
+            <Link className="underline" href="/teste-client">
+              Aula 4 - Test-client
             </Link>
           </li>
         </ol>

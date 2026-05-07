@@ -1,7 +1,7 @@
 "use client";
 
 import {useEffect, useState} from "react";
-import {Button} from "../../components/aula-2/Button";
+import {Button} from "../../../components/aula-2/Button";
 
 export const Contador = () => {
     const [contador, setContador] = useState(0);

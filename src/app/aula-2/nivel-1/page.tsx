@@ -1,4 +1,4 @@
-import {ContadorGlobal} from '../../components/aula-2/ContadorGlobal'
+import {ContadorGlobal} from '../../../components/aula-2/ContadorGlobal'
 
 const Page = () => (
    <div>
